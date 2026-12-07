@@ -1,13 +1,13 @@
-name: 每日更新新聞與勞動部公告
+name: 每週一三五日更新新聞與勞動部公告
 on:
   workflow_dispatch:
   schedule:
-    # Taiwan 09:00 / UTC 01:00
-    - cron: '0 1 * * *'
+    # 每週一、三、五、日 台灣時間 09:00（UTC 01:00）
+    - cron: '0 1 * * 0,1,3,5'
 permissions:
   contents: write
 concurrency:
-  group: labor-news-daily
+  group: labor-news-scheduled
   cancel-in-progress: false
 jobs:
   update:
@@ -29,7 +29,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/news.json data/editorial.json sitemap.xml stories/
           if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh daily editorial news and official notices"
+            git commit -m "chore: refresh scheduled editorial news and official notices"
             git pull --rebase origin main
             git push
           fi
