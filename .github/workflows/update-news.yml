@@ -1,9 +1,9 @@
-name: 每週一三五日更新新聞與勞動部公告
+name: 每日更新新聞與勞動部公告
 on:
   workflow_dispatch:
   schedule:
-    # 每週一、三、五、日 台灣時間 09:00（UTC 01:00）
-    - cron: '0 1 * * 0,1,3,5'
+    # 每天台灣時間 09:00（UTC 01:00）
+    - cron: '0 1 * * *'
 permissions:
   contents: write
 concurrency:
