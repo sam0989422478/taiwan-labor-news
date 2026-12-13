@@ -1,6 +1,74 @@
 {
-  "updated_at": "2026-12-12T10:41:27.776250+08:00",
+  "updated_at": "2026-12-13T10:32:11.564822+08:00",
   "articles": [
+    {
+      "id": "18eae8bb741d2da3",
+      "title": "工資工時焦點｜2027 年 1 月新制一次看：最低工資 3 萬 900 元、勞保費 13%、產假 14 周，普發一萬何時領？",
+      "date": "2026-12-12",
+      "published_at": "2026-12-13T10:32:14.170687+08:00",
+      "category": "工資工時",
+      "source": "經理人",
+      "source_title": "2027 年 1 月新制一次看：最低工資 3 萬 900 元、勞保費 13%、產假 14 周，普發一萬何時領？ - 經理人",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PUTlLQk1FTjBVZGJqWTlreS0tdVpqdHZpSWoyeWVCSmN0Z3liSTg5dHpOamtTWlBZQWNfckpJb2JxLUQ1azZURTFmc09HUTZVeERvQUxoX1lGMjFpZ2o0Qg?oc=5",
+      "summary": "近期勞動議題受到關注。根據「經理人」於 2026-12-12 發布的新聞標題，相關焦點為「2027 年 1 月新制一次看：最低工資 3 萬 900 元、勞保費 13%、產假 14 周，普發一萬何時領？」。",
+      "body": [
+        {
+          "heading": "新聞焦點",
+          "text": "近期勞動議題受到關注。根據「經理人」於 2026-12-12 發布的新聞標題，相關焦點為「2027 年 1 月新制一次看：最低工資 3 萬 900 元、勞保費 13%、產假 14 周，普發一萬何時領？」。"
+        },
+        {
+          "heading": "台灣勞基觀察",
+          "text": "本篇為台灣勞基新聞網的原創導讀與企業管理提醒，依公開新聞標題及來源資訊整理；尚未獨立核實新聞全文細節，不將媒體報導、修法提案或爭議指控視為已確定的法律結論。"
+        },
+        {
+          "heading": "企業主可以先做的三件事",
+          "items": [
+            "確認公司現行工時、排班及出勤紀錄是否完整",
+            "檢查薪資項目與相關給付的計算方式",
+            "如涉及新制，應先核對主管機關公布的適用日期"
+          ]
+        },
+        {
+          "heading": "資料與查證",
+          "text": "資料來源：經理人；來源日期：2026-12-12。本文為編輯導讀，完整事實與法規適用請查閱下方原始報導及主管機關公告。"
+        }
+      ],
+      "kind": "編輯導讀"
+    },
+    {
+      "id": "796682794c86af18",
+      "title": "勞資關係焦點｜爭議難解 美光桃園工會批政府互踢皮球",
+      "date": "2026-12-12",
+      "published_at": "2026-12-13T10:32:14.170676+08:00",
+      "category": "勞資關係",
+      "source": "UDN",
+      "source_title": "爭議難解 美光桃園工會批政府互踢皮球 - UDN",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XYkNrdHd5bktUSFZOVUlfZllwblVpaUUwQ0d5T0tWX2pNamZRYUU0dkl0aXZ2MmdsZzFLQTBZUnlVZDZpVnRPempxTEl1WTJr0gFWQVVfeXFMTlBVVTZkRHRTMzdMa1pPVEp0QmFna3hLZUpCNGV2eXA3YkVOQUh3cTkzaWNHdmN2VnZrMVZ5MzN4a2U0VVhqc0VoQkxacmUzbU92a1pnOHc?oc=5",
+      "summary": "近期勞動議題受到關注。根據「UDN」於 2026-12-12 發布的新聞標題，相關焦點為「爭議難解 美光桃園工會批政府互踢皮球」。",
+      "body": [
+        {
+          "heading": "新聞焦點",
+          "text": "近期勞動議題受到關注。根據「UDN」於 2026-12-12 發布的新聞標題，相關焦點為「爭議難解 美光桃園工會批政府互踢皮球」。"
+        },
+        {
+          "heading": "台灣勞基觀察",
+          "text": "本篇為台灣勞基新聞網的原創導讀與企業管理提醒，依公開新聞標題及來源資訊整理；尚未獨立核實新聞全文細節，不將媒體報導、修法提案或爭議指控視為已確定的法律結論。"
+        },
+        {
+          "heading": "企業主可以先做的三件事",
+          "items": [
+            "檢查相關勞動契約與工作規則是否清楚",
+            "保存溝通、協商及書面通知紀錄",
+            "遇到個別爭議，先核對實際事實與適用法規"
+          ]
+        },
+        {
+          "heading": "資料與查證",
+          "text": "資料來源：UDN；來源日期：2026-12-12。本文為編輯導讀，完整事實與法規適用請查閱下方原始報導及主管機關公告。"
+        }
+      ],
+      "kind": "編輯導讀"
+    },
     {
       "id": "2fcaf42a76ec437d",
       "title": "政策法規焦點｜月薪3萬900元旦上路 勞保費同步漲",
@@ -99,6 +167,74 @@
         {
           "heading": "資料與查證",
           "text": "資料來源：UDN；來源日期：2026-12-12。本文為編輯導讀，完整事實與法規適用請查閱下方原始報導及主管機關公告。"
+        }
+      ],
+      "kind": "編輯導讀"
+    },
+    {
+      "id": "66aac8ea83ce2800",
+      "title": "政策法規焦點｜松下爆炸停工逾月！員工生計受衝擊 80人赴新竹縣府協商",
+      "date": "2026-12-11",
+      "published_at": "2026-12-13T10:32:14.170769+08:00",
+      "category": "政策法規",
+      "source": "中時新聞網",
+      "source_title": "松下爆炸停工逾月！員工生計受衝擊 80人赴新竹縣府協商 - 中時新聞網",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90cUJwQ1lSdFVMenQyWm1hZnRBcWYySUowTEFzMmNEc2pGTFZoSlNLUnJidEg1dUtmSk96Y2p6c3dIRlN6N3ExMEpTMjBnZGxIdzZWNFYzRmhnVS1VcDZfX1c2dEtsVmZtTkhZbjJR?oc=5",
+      "summary": "近期勞動議題受到關注。根據「中時新聞網」於 2026-12-11 發布的新聞標題，相關焦點為「松下爆炸停工逾月！員工生計受衝擊 80人赴新竹縣府協商」。",
+      "body": [
+        {
+          "heading": "新聞焦點",
+          "text": "近期勞動議題受到關注。根據「中時新聞網」於 2026-12-11 發布的新聞標題，相關焦點為「松下爆炸停工逾月！員工生計受衝擊 80人赴新竹縣府協商」。"
+        },
+        {
+          "heading": "台灣勞基觀察",
+          "text": "本篇為台灣勞基新聞網的原創導讀與企業管理提醒，依公開新聞標題及來源資訊整理；尚未獨立核實新聞全文細節，不將媒體報導、修法提案或爭議指控視為已確定的法律結論。"
+        },
+        {
+          "heading": "企業主可以先做的三件事",
+          "items": [
+            "確認政策目前處於提案、修法或施行哪個階段",
+            "盤點公司制度可能受影響的項目",
+            "依主管機關正式公告調整內部管理"
+          ]
+        },
+        {
+          "heading": "資料與查證",
+          "text": "資料來源：中時新聞網；來源日期：2026-12-11。本文為編輯導讀，完整事實與法規適用請查閱下方原始報導及主管機關公告。"
+        }
+      ],
+      "kind": "編輯導讀"
+    },
+    {
+      "id": "cf91bf2dad11de5c",
+      "title": "政策法規焦點｜獨／松下湖口廠爆炸廠房全毀 員工無法上班 今協商離職方案",
+      "date": "2026-12-11",
+      "published_at": "2026-12-13T10:32:14.170757+08:00",
+      "category": "政策法規",
+      "source": "UDN",
+      "source_title": "獨／松下湖口廠爆炸廠房全毀 員工無法上班 今協商離職方案 - UDN",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42dm5CLVN1NE1GVy1kUGFPM01XV3ZuLUF1RHpVQTlfMDdYMUJ3YXFoNjhybURkTm9TWnpIN0dXanRYM2pCa0tzVHJKREtTYXNU0gFWQVVfeXFMTnd4Y3FLMHQ3Q0JfdW04MGJmZW5SbXE0NUFTTXYtQkpqR0JWQm9ORHJ1NDcwa1lSVzk5bTlqNnUtb282T3ZBc0Y3bGIzejAwUXoxQjNHekE?oc=5",
+      "summary": "近期勞動議題受到關注。根據「UDN」於 2026-12-11 發布的新聞標題，相關焦點為「獨／松下湖口廠爆炸廠房全毀 員工無法上班 今協商離職方案」。",
+      "body": [
+        {
+          "heading": "新聞焦點",
+          "text": "近期勞動議題受到關注。根據「UDN」於 2026-12-11 發布的新聞標題，相關焦點為「獨／松下湖口廠爆炸廠房全毀 員工無法上班 今協商離職方案」。"
+        },
+        {
+          "heading": "台灣勞基觀察",
+          "text": "本篇為台灣勞基新聞網的原創導讀與企業管理提醒，依公開新聞標題及來源資訊整理；尚未獨立核實新聞全文細節，不將媒體報導、修法提案或爭議指控視為已確定的法律結論。"
+        },
+        {
+          "heading": "企業主可以先做的三件事",
+          "items": [
+            "確認政策目前處於提案、修法或施行哪個階段",
+            "盤點公司制度可能受影響的項目",
+            "依主管機關正式公告調整內部管理"
+          ]
+        },
+        {
+          "heading": "資料與查證",
+          "text": "資料來源：UDN；來源日期：2026-12-11。本文為編輯導讀，完整事實與法規適用請查閱下方原始報導及主管機關公告。"
         }
       ],
       "kind": "編輯導讀"
