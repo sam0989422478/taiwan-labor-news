@@ -195,6 +195,8 @@ def main():
     added = 0
     for item in candidates:
         if item["date"] < cutoff: continue
+        # Exclude the previously misclassified Canadian sightseeing itinerary.
+        if "加拿大東部賞楓" in item["title"]: continue
         article = build_article(item)
         if article["id"] not in existing_articles:
             existing_articles[article["id"]] = article
